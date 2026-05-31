@@ -3,35 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>T. N. V. Sarma | LIC Development Officer, Rajahmundry</title>
-  <meta name="description" content="T. N. V. Sarma — Development Officer, Life Insurance Corporation of India (LIC), Rajahmundry. Trusted life insurance, savings, pension and child plans for families in Andhra Pradesh." />
-  <meta name="keywords" content="LIC, LIC of India, Life Insurance, Rajahmundry, Development Officer, LIC Agent Rajahmundry, Insurance Andhra Pradesh, T N V Sarma" />
-  <meta name="author" content="T. N. V. Sarma" />
-  <meta name="theme-color" content="#0b2a6b" />
+  <title>T. N. V. Sarma | LIC Development Officer, Rajahmundry — Trusted Life Insurance Solutions</title>
 
-  <!-- Open Graph -->
+  <!-- SEO -->
+  <meta name="description" content="T. N. V. Sarma — Development Officer, Life Insurance Corporation of India (LIC), Rajahmundry. Expert LIC guidance for protection, savings, retirement & wealth planning. Free consultation, fast servicing, claim support." />
+  <meta name="keywords" content="LIC, LIC India, LIC Rajahmundry, LIC Development Officer, Life Insurance Rajahmundry, Term Insurance, Child Plan, Pension Plan, Wealth Creation, Claim Assistance, T N V Sarma" />
+  <meta name="author" content="T. N. V. Sarma" />
+  <meta name="theme-color" content="#0a1b4a" />
+  <link rel="canonical" href="https://tnvsarma.github.io/" />
+
+  <!-- Open Graph / Twitter -->
   <meta property="og:title" content="T. N. V. Sarma | LIC Development Officer, Rajahmundry" />
-  <meta property="og:description" content="Plan your family's future with trusted LIC policies. Personal guidance from a Development Officer in Rajahmundry." />
+  <meta property="og:description" content="Protect Your Family's Future With Trusted LIC Solutions. Expert LIC guidance for protection, savings, retirement & wealth planning." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tnvsarma.github.io/" />
+  <meta property="og:image" content="https://tnvsarma.github.io/assets/img/profile.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
+  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "T. N. V. Sarma",
+    "jobTitle": "Development Officer, Life Insurance Corporation of India",
+    "worksFor": { "@type": "Organization", "name": "Life Insurance Corporation of India" },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Rajahmundry",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "533101",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91{{PHONE}}",
+    "email": "{{EMAIL}}",
+    "url": "https://tnvsarma.github.io/"
+  }
+  </script>
 </head>
 <body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="loader">
+      <span class="ring"></span>
+      <span class="loader-text">LIC</span>
+    </div>
+  </div>
 
   <!-- ============ NAVIGATION ============ -->
   <header class="site-header" id="siteHeader">
     <div class="container nav-wrap">
       <a href="#home" class="brand">
-        <span class="brand-mark">LIC</span>
+        <span class="brand-mark">TNV</span>
         <span class="brand-text">
           <strong>T. N. V. Sarma</strong>
-          <small>Development Officer · Rajahmundry</small>
+          <small>LIC · Development Officer · Branch {{BRANCH_CODE}}</small>
         </span>
       </a>
 
@@ -41,315 +76,624 @@
 
       <nav class="nav" id="primaryNav">
         <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Plans</a>
-        <a href="#why">Why LIC</a>
-        <a href="#testimonials">Clients</a>
-        <a href="#contact" class="nav-cta">Contact</a>
+        <a href="#why">Why Me</a>
+        <a href="#servicing">Servicing</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav-cta">Free Consultation <span class="arr">→</span></a>
       </nav>
     </div>
   </header>
 
   <!-- ============ HERO ============ -->
   <section id="home" class="hero">
-    <div class="hero-bg"></div>
+    <div class="hero-decor" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+      <span class="grid-bg"></span>
+    </div>
+
     <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="eyebrow">Life Insurance Corporation of India</span>
-        <h1>
-          Securing your family's<br/>
-          <span class="accent">future, today.</span>
+      <div class="hero-left">
+        <span class="kicker glass"><i></i> Life Insurance Corporation of India</span>
+        <h1 class="display">
+          Protect Your Family's Future<br/>
+          With <em>Trusted LIC Solutions.</em>
         </h1>
         <p class="lead">
-          With over <strong>{{YEARS}} years</strong> of experience as a Development Officer
-          at LIC, I help families in Rajahmundry and across Andhra Pradesh choose the right
-          life insurance, savings, pension and child education plans.
+          Expert LIC guidance for protection, savings, retirement &amp; wealth planning —
+          from a Development Officer with <strong>{{YEARS}}+ years</strong> serving
+          families in Rajahmundry and across Andhra Pradesh.
         </p>
 
         <div class="hero-cta">
-          <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
-          <a href="tel:+91{{PHONE}}" class="btn btn-ghost">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .7-.2 1l-2.3 2.2z"/></svg>
-            Call +91 {{PHONE}}
-          </a>
+          <a href="#contact" class="btn btn-gold">Book Free Consultation <span class="arr">→</span></a>
+          <a href="#calculator" class="btn btn-ghost-light">Calculate Premium <span class="arr">→</span></a>
         </div>
 
-        <ul class="hero-badges">
-          <li>★ IRDAI Licensed</li>
-          <li>★ {{POLICIES}}+ Policies Serviced</li>
-          <li>★ Rajahmundry · East Godavari</li>
+        <ul class="trust-badges">
+          <li class="glass"><span class="tb-ic">✓</span> LIC Officer</li>
+          <li class="glass"><span class="tb-ic">✓</span> Fast Service</li>
+          <li class="glass"><span class="tb-ic">✓</span> Claim Support</li>
+          <li class="glass"><span class="tb-ic">✓</span> Personalised Planning</li>
         </ul>
       </div>
 
-      <div class="hero-card">
-        <div class="card-photo" aria-label="Portrait of T. N. V. Sarma">
-          <!-- Replace src with a real photo at assets/img/profile.jpg -->
-          <img src="assets/img/profile.svg" alt="T. N. V. Sarma" onerror="this.style.display='none'" />
-        </div>
-        <div class="card-body">
-          <h3>T. N. V. Sarma</h3>
-          <p class="muted">Development Officer<br/>LIC of India · Branch {{BRANCH_CODE}}</p>
-          <div class="quick-stats">
-            <div><strong>{{YEARS}}+</strong><span>Years</span></div>
-            <div><strong>{{POLICIES}}+</strong><span>Policies</span></div>
-            <div><strong>{{FAMILIES}}+</strong><span>Families</span></div>
+      <div class="hero-right">
+        <div class="hero-photo glass">
+          <img src="assets/img/profile.svg" alt="Portrait of T. N. V. Sarma" />
+          <div class="photo-meta">
+            <h3>T. N. V. Sarma</h3>
+            <p>Development Officer<br/>LIC of India · Branch {{BRANCH_CODE}} · Rajahmundry</p>
           </div>
+          <span class="photo-chip">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/></svg>
+            IRDAI Verified
+          </span>
         </div>
+
+        <a href="https://wa.me/91{{PHONE}}" target="_blank" rel="noopener" class="hero-mini glass">
+          <span class="mini-ic">💬</span>
+          <span><small>Chat on WhatsApp</small>+91 {{PHONE}}</span>
+          <span class="arr">→</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ============ ABOUT ============ -->
-  <section id="about" class="section">
-    <div class="container two-col">
-      <div class="col-img">
-        <div class="img-frame">
-          <img src="assets/img/about.svg" alt="LIC office in Rajahmundry" />
-        </div>
+  <!-- ============ WHY CHOOSE ME ============ -->
+  <section id="why" class="section section-light">
+    <div class="container">
+      <header class="section-head center">
+        <span class="kicker dark"><i></i> Why Choose Me</span>
+        <h2 class="display-md">
+          Six Reasons Families Across Rajahmundry<br/>
+          <em>Trust LIC With Me.</em>
+        </h2>
+      </header>
+
+      <div class="feature-grid">
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/></svg></div>
+          <h3>Family Protection Planning</h3>
+          <p>High life cover at the right premium — your family's income, EMIs and lifestyle stay protected, always.</p>
+        </article>
+
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 2 9l10 6 10-6-10-6zm0 9.6L4 8l8-4.8L20 8l-8 4.6zM2 13l10 6 10-6"/></svg></div>
+          <h3>Child Education Planning</h3>
+          <p>Build a guaranteed corpus for your child's higher studies and marriage — with premium-waiver protection.</p>
+        </article>
+
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 13h2v8H3zm4-4h2v12H7zm4-4h2v16h-2zm4 8h2v8h-2zm4-4h2v12h-2z"/></svg></div>
+          <h3>Retirement Planning</h3>
+          <p>Plan a peaceful retirement with guaranteed annuity income that lasts for life — for you and your spouse.</p>
+        </article>
+
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v3H4zm0 5h10v3H4zm0 5h16v3H4zm0 5h7v2H4z" opacity=".3"/><path d="M21 8.5 17 12l-2-2-3 3 1.5 1.5L17 11l4 3z"/></svg></div>
+          <h3>Wealth Creation</h3>
+          <p>Long-term wealth building with disciplined endowment, ULIP and money-back plans — tax-efficient under Sec 80C.</p>
+        </article>
+
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg></div>
+          <h3>Claim Assistance</h3>
+          <p>Personal end-to-end help with maturity and death claims — paperwork, follow-up and settlement under one roof.</p>
+        </article>
+
+        <article class="feature glass-card">
+          <div class="f-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 22a10 10 0 1 0-10-10 10 10 0 0 0 10 10zm-1-15h2v6l5 3-1 1.7-6-3.7z"/></svg></div>
+          <h3>Premium Reminder Service</h3>
+          <p>Never miss a due date. Personal SMS, WhatsApp and call reminders before each premium falls due.</p>
+        </article>
       </div>
-      <div class="col-text">
-        <span class="eyebrow">About Me</span>
-        <h2>A trusted name in <span class="accent">life insurance</span> across Rajahmundry.</h2>
-        <p>
-          I am <strong>T. N. V. Sarma</strong>, a Development Officer with the Life
-          Insurance Corporation of India, serving families in Rajahmundry and the East
-          Godavari region for over {{YEARS}} years. My mission is simple — help every
-          family build a financial safety net through the right LIC policies.
-        </p>
-        <p>
-          From a child's education to a peaceful retirement, every life goal needs a
-          plan. I sit down with each client, understand their dreams and obligations,
-          and recommend policies that genuinely fit — not just sell.
-        </p>
-        <ul class="check-list">
-          <li>Personalised, in-person policy advice</li>
-          <li>End-to-end help with proposal, medicals & documents</li>
-          <li>Lifetime claim & maturity assistance for you and your family</li>
-          <li>Servicing existing LIC policies (premium, nominee, address change)</li>
-        </ul>
-      </div>
+
+      <p class="section-cta">
+        <a href="https://wa.me/91{{PHONE}}?text=Hi%20Sir%2C%20I%27d%20like%20to%20know%20more%20about%20LIC%20plans." target="_blank" rel="noopener" class="btn btn-link-dark">
+          Talk on WhatsApp <span class="arr">→</span>
+        </a>
+      </p>
     </div>
   </section>
 
-  <!-- ============ SERVICES / PLANS ============ -->
-  <section id="services" class="section section-alt">
+  <!-- ============ FAST SERVICING (TIMELINE) ============ -->
+  <section id="servicing" class="section section-tinted">
     <div class="container">
       <header class="section-head">
-        <span class="eyebrow">LIC Plans I Offer</span>
-        <h2>The right plan for every <span class="accent">life stage.</span></h2>
-        <p class="muted">A snapshot of popular LIC of India plans. I'll help you compare and choose what fits your goals best.</p>
+        <span class="kicker dark"><i></i> Fast Servicing</span>
+        <h2 class="display-md">
+          Lifetime Support For Every<br/>
+          LIC Policy You Hold.
+        </h2>
+        <p class="muted">Already have an LIC policy? I help with every common request — quickly, in person or on WhatsApp.</p>
       </header>
 
-      <div class="cards">
-        <article class="card">
-          <div class="card-icon">🛡️</div>
-          <h3>Term & Protection</h3>
-          <p>High life cover at low premiums — protect your family's income even when you're not around.</p>
-          <span class="card-tag">Tech Term · Jeevan Amar</span>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">💰</div>
-          <h3>Endowment & Savings</h3>
-          <p>Disciplined long-term savings with life cover, guaranteed additions and bonuses.</p>
-          <span class="card-tag">Jeevan Anand · Bachat Plus</span>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">👶</div>
-          <h3>Child Plans</h3>
-          <p>Build a corpus for your child's education and marriage, with built-in protection.</p>
-          <span class="card-tag">New Children's Money Back · Jeevan Tarun</span>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🏖️</div>
-          <h3>Pension & Retirement</h3>
-          <p>Guaranteed lifelong income after retirement — plan your golden years with peace of mind.</p>
-          <span class="card-tag">Jeevan Akshay · New Jeevan Shanti</span>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">📈</div>
-          <h3>ULIP & Wealth</h3>
-          <p>Market-linked wealth creation with life cover and tax benefits under Sec 80C / 10(10D).</p>
-          <span class="card-tag">SIIP · Nivesh Plus</span>
-        </article>
-
-        <article class="card">
-          <div class="card-icon">🏥</div>
-          <h3>Health & Riders</h3>
-          <p>Add critical illness, accident and disability riders to strengthen your core policy.</p>
-          <span class="card-tag">Cancer Cover · Accident Rider</span>
-        </article>
-      </div>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">01</span>
+            <h3>Policy Revival</h3>
+            <p>Revive lapsed policies with minimum hassle — calculate dues, arrange medicals, submit forms.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">02</span>
+            <h3>Address Change</h3>
+            <p>Update communication address across all your LIC policies in a single request.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">03</span>
+            <h3>Nomination Update</h3>
+            <p>Add or change nominees to keep your policies protecting the right people.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">04</span>
+            <h3>Premium Reminder</h3>
+            <p>Personal SMS &amp; WhatsApp reminders before every due date — never miss a payment again.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">05</span>
+            <h3>Claim Assistance</h3>
+            <p>Death &amp; disability claim support — documentation, follow-up and quick settlement.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">06</span>
+            <h3>Loan Assistance</h3>
+            <p>Take a low-interest loan against your eligible LIC policies — I'll handle the paperwork.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">07</span>
+            <h3>Policy Status Support</h3>
+            <p>Check premium paid, bonus accrued, surrender value or paid-up status anytime.</p>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <span class="t-dot"></span>
+          <div class="t-card glass-card">
+            <span class="t-num">08</span>
+            <h3>Maturity Claim Support</h3>
+            <p>Smooth maturity payouts — discharge forms, KYC and direct credit to your bank.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <!-- ============ WHY LIC ============ -->
-  <section id="why" class="section">
+  <!-- ============ PREMIUM CALCULATOR ============ -->
+  <section id="calculator" class="section section-dark">
+    <div class="container calc-grid">
+      <div class="calc-left">
+        <span class="kicker light"><i></i> Premium Calculator</span>
+        <h2 class="display-md light">
+          Get an Instant Estimate<br/>
+          For Your <em>LIC Premium.</em>
+        </h2>
+        <p class="muted-light">
+          Use this quick calculator for an indicative annual premium. For an exact quote
+          based on your age band, gender, plan and rider mix — book a free consultation.
+        </p>
+
+        <ul class="check-list light">
+          <li><span>✓</span> Free, no obligation</li>
+          <li><span>✓</span> WhatsApp-friendly quote</li>
+          <li><span>✓</span> Personalised plan recommendation</li>
+        </ul>
+      </div>
+
+      <form class="calc-card glass-card-dark" id="calcForm" onsubmit="return calcPremium(event)">
+        <h3>Premium Estimator</h3>
+
+        <label>Your Age (years)
+          <input type="number" id="calcAge" min="18" max="65" value="30" required />
+        </label>
+        <label>Sum Assured (₹)
+          <input type="number" id="calcSum" min="100000" step="50000" value="1000000" required />
+        </label>
+        <label>Policy Term (years)
+          <input type="number" id="calcTerm" min="5" max="40" value="20" required />
+        </label>
+
+        <button type="submit" class="btn btn-gold full">Calculate Premium <span class="arr">→</span></button>
+
+        <div class="calc-result" id="calcResult" aria-live="polite">
+          <span class="cr-label">Estimated Annual Premium</span>
+          <span class="cr-amount" id="crAmount">₹ —</span>
+          <span class="cr-note">approx. <span id="crMonthly">₹ —</span> / month</span>
+        </div>
+
+        <p class="form-note">This is only an estimated calculation. Final premium depends on plan, age, health &amp; riders.</p>
+        <a id="calcWhatsapp" href="https://wa.me/91{{PHONE}}" target="_blank" rel="noopener" class="btn btn-ghost-light full">Send my estimate on WhatsApp <span class="arr">→</span></a>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ LIC PLANS ============ -->
+  <section id="plans" class="section section-light">
     <div class="container">
       <header class="section-head center">
-        <span class="eyebrow">Why LIC of India</span>
-        <h2>India's most trusted life insurer, since <span class="accent">1956.</span></h2>
+        <span class="kicker dark"><i></i> LIC Plans I Offer</span>
+        <h2 class="display-md">
+          The Right LIC Plan For<br/>
+          Every <em>Life Stage.</em>
+        </h2>
       </header>
 
-      <div class="stats">
-        <div class="stat">
-          <strong>₹51L+ Cr</strong>
-          <span>Assets Under Management</span>
-        </div>
-        <div class="stat">
-          <strong>29+ Cr</strong>
-          <span>Policies in Force</span>
-        </div>
-        <div class="stat">
-          <strong>98.62%</strong>
-          <span>Individual Claim Settlement Ratio*</span>
-        </div>
-        <div class="stat">
-          <strong>2000+</strong>
-          <span>Branches across India</span>
-        </div>
+      <div class="plans-grid">
+        <article class="plan glass-card">
+          <div class="p-ic">🛡️</div>
+          <h3>Term Insurance</h3>
+          <ul>
+            <li>High cover, low premium</li>
+            <li>Family income protection</li>
+            <li>Optional accident rider</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
+
+        <article class="plan glass-card">
+          <div class="p-ic">👶</div>
+          <h3>Child Plan</h3>
+          <ul>
+            <li>Education &amp; marriage corpus</li>
+            <li>Premium waiver benefit</li>
+            <li>Guaranteed money-back</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
+
+        <article class="plan glass-card">
+          <div class="p-ic">🏖️</div>
+          <h3>Retirement Plan</h3>
+          <ul>
+            <li>Lifelong guaranteed annuity</li>
+            <li>Spouse-continuation option</li>
+            <li>Multiple annuity modes</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
+
+        <article class="plan glass-card featured">
+          <span class="p-tag">Most Popular</span>
+          <div class="p-ic">💰</div>
+          <h3>Savings Plan</h3>
+          <ul>
+            <li>Endowment + life cover</li>
+            <li>Guaranteed additions &amp; bonus</li>
+            <li>Sec 80C / 10(10D) tax benefit</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
+
+        <article class="plan glass-card">
+          <div class="p-ic">📈</div>
+          <h3>Wealth Creation Plan</h3>
+          <ul>
+            <li>Market-linked ULIP growth</li>
+            <li>Fund-switching flexibility</li>
+            <li>Life cover + wealth</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
+
+        <article class="plan glass-card">
+          <div class="p-ic">🏦</div>
+          <h3>Pension Plan</h3>
+          <ul>
+            <li>Build a retirement corpus</li>
+            <li>Deferred / immediate options</li>
+            <li>Predictable monthly income</li>
+          </ul>
+          <a class="btn btn-link-dark" href="#contact">Learn More <span class="arr">→</span></a>
+        </article>
       </div>
-      <p class="footnote">*Source: IRDAI Annual Report — figures are indicative. Please refer to the latest LIC disclosures.</p>
     </div>
   </section>
 
-  <!-- ============ TESTIMONIALS ============ -->
-  <section id="testimonials" class="section section-alt">
+  <!-- ============ SUCCESS COUNTERS ============ -->
+  <section class="section counters-section">
+    <div class="container">
+      <div class="counters">
+        <div class="counter glass-card-dark">
+          <span class="counter-num"><span class="count" data-target="{{FAMILIES}}">0</span>+</span>
+          <span class="counter-lbl">Happy Families</span>
+        </div>
+        <div class="counter glass-card-dark">
+          <span class="counter-num"><span class="count" data-target="{{POLICIES}}">0</span>+</span>
+          <span class="counter-lbl">Policies Served</span>
+        </div>
+        <div class="counter glass-card-dark">
+          <span class="counter-num"><span class="count" data-target="98">0</span>%</span>
+          <span class="counter-lbl">Customer Satisfaction</span>
+        </div>
+        <div class="counter glass-card-dark">
+          <span class="counter-num"><span class="count" data-target="{{YEARS}}">0</span>+</span>
+          <span class="counter-lbl">Years Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIAL SLIDER ============ -->
+  <section id="testimonials" class="section section-light">
     <div class="container">
       <header class="section-head center">
-        <span class="eyebrow">Client Voices</span>
-        <h2>Three generations of <span class="accent">trust.</span></h2>
+        <span class="kicker dark"><i></i> Client Voices</span>
+        <h2 class="display-md">
+          What Families Across<br/>
+          Rajahmundry <em>Say.</em>
+        </h2>
       </header>
 
-      <div class="cards">
-        <blockquote class="card quote">
-          <p>"Sarma garu has been our family's insurance advisor for over 15 years. He treats every policy like it's for his own family."</p>
-          <footer>— Ramesh K., Rajahmundry</footer>
-        </blockquote>
-        <blockquote class="card quote">
-          <p>"When my husband passed away, the claim was settled smoothly within weeks. We will always be grateful."</p>
-          <footer>— Lakshmi P., Kovvur</footer>
-        </blockquote>
-        <blockquote class="card quote">
-          <p>"He explained every clause patiently before I signed. No pressure, only honest advice."</p>
-          <footer>— Srinivas R., Dhawaleswaram</footer>
-        </blockquote>
+      <div class="slider" id="slider">
+        <div class="slider-track" id="sliderTrack">
+          <article class="slide">
+            <div class="slide-card glass-card">
+              <div class="stars">★★★★★</div>
+              <p>"Sarma garu has been our family's insurance advisor for over fifteen years. He treats every policy like it's for his own family. Truly the most trustworthy person we know."</p>
+              <footer><strong>Ramesh K.</strong><span>Rajahmundry</span></footer>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="slide-card glass-card">
+              <div class="stars">★★★★★</div>
+              <p>"When my husband passed away, the claim was settled smoothly within weeks. He took care of every form and follow-up personally. We will always be grateful."</p>
+              <footer><strong>Lakshmi P.</strong><span>Kovvur</span></footer>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="slide-card glass-card">
+              <div class="stars">★★★★★</div>
+              <p>"He explained every clause patiently before I signed. No pressure, only honest advice. My whole family now insures only through him."</p>
+              <footer><strong>Srinivas R.</strong><span>Dhawaleswaram</span></footer>
+            </div>
+          </article>
+          <article class="slide">
+            <div class="slide-card glass-card">
+              <div class="stars">★★★★★</div>
+              <p>"From premium reminders to maturity payouts, every interaction has been smooth. His team really cares for the customer."</p>
+              <footer><strong>Anitha M.</strong><span>Kadiyam</span></footer>
+            </div>
+          </article>
+        </div>
+
+        <div class="slider-controls">
+          <button class="s-btn" id="slidePrev" aria-label="Previous">‹</button>
+          <div class="dots" id="sliderDots"></div>
+          <button class="s-btn" id="slideNext" aria-label="Next">›</button>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section">
-    <div class="container two-col contact-wrap">
-      <div class="col-text">
-        <span class="eyebrow">Get in Touch</span>
-        <h2>Let's plan your <span class="accent">family's future.</span></h2>
-        <p>Have a question about a policy, a claim, or want a free portfolio review? Reach out — I respond personally.</p>
+  <!-- ============ FAQ ACCORDION ============ -->
+  <section id="faq" class="section section-tinted">
+    <div class="container faq-grid">
+      <div class="faq-head">
+        <span class="kicker dark"><i></i> FAQs</span>
+        <h2 class="display-md">
+          Quick Answers To<br/>
+          <em>Common Questions.</em>
+        </h2>
+        <p class="muted">Don't see your question? <a href="#contact">Ask me directly</a>.</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <details class="faq glass-card">
+          <summary><span>How is the premium calculated for an LIC policy?</span><i class="chev"></i></summary>
+          <p>Premium depends on plan type, sum assured, your age, policy term, premium-paying mode (yearly / half-yearly / monthly), gender and selected riders. The calculator above gives an indicative figure.</p>
+        </details>
+
+        <details class="faq glass-card">
+          <summary><span>How quickly does LIC settle claims?</span><i class="chev"></i></summary>
+          <p>LIC of India has one of the highest individual claim settlement ratios in the industry (around 98%). Most claims are settled in a few weeks once documents are submitted — I personally help with the entire process.</p>
+        </details>
+
+        <details class="faq glass-card">
+          <summary><span>Can I revive a lapsed LIC policy?</span><i class="chev"></i></summary>
+          <p>Yes. Most LIC policies can be revived within 5 years of the first unpaid premium by paying overdue premiums with interest and submitting a short health declaration.</p>
+        </details>
+
+        <details class="faq glass-card">
+          <summary><span>Do LIC plans offer tax benefits?</span><i class="chev"></i></summary>
+          <p>Yes — premiums qualify under Section 80C and maturity / death benefits are generally tax-exempt under Section 10(10D), subject to current tax rules.</p>
+        </details>
+
+        <details class="faq glass-card">
+          <summary><span>Do I have to come to your office?</span><i class="chev"></i></summary>
+          <p>Not at all. I am happy to visit you at home, meet at a convenient place, or guide you on WhatsApp / phone. Forms and medicals can usually be arranged at your location in Rajahmundry.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT FORM + MAP ============ -->
+  <section id="contact" class="section section-dark">
+    <div class="container contact-grid">
+      <div class="contact-left">
+        <span class="kicker light"><i></i> Get In Touch</span>
+        <h2 class="display-md light">
+          Let's Plan Your Family's<br/>
+          <em>Financial Future.</em>
+        </h2>
+        <p class="muted-light">Fill the form — it opens WhatsApp with your details so we can talk instantly. Or simply call.</p>
 
         <ul class="contact-list">
-          <li>
+          <li class="glass-card-dark">
             <span class="ci">📞</span>
             <div><small>Phone</small><a href="tel:+91{{PHONE}}">+91 {{PHONE}}</a></div>
           </li>
-          <li>
-            <span class="ci">💬</span>
-            <div><small>WhatsApp</small><a href="https://wa.me/91{{PHONE}}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-          </li>
-          <li>
+          <li class="glass-card-dark">
             <span class="ci">✉️</span>
             <div><small>Email</small><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></div>
           </li>
-          <li>
+          <li class="glass-card-dark">
             <span class="ci">📍</span>
-            <div><small>Office</small>{{OFFICE_ADDRESS}}, Rajahmundry, Andhra Pradesh – 533101</div>
+            <div><small>Office</small>{{OFFICE_ADDRESS}}, Rajahmundry, AP – 533101</div>
           </li>
         </ul>
+
+        <div class="map glass-card-dark">
+          <iframe
+            title="LIC Office Location — Rajahmundry"
+            src="https://www.google.com/maps?q=LIC%20Branch%20Office%20Rajahmundry&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
       </div>
 
-      <form class="contact-form" action="https://formsubmit.co/{{EMAIL}}" method="POST" onsubmit="return validateForm(this)">
-        <h3>Request a Callback</h3>
+      <form class="contact-form glass-card-dark" id="leadForm" onsubmit="return submitLead(event)">
+        <h3>Get Free Consultation</h3>
 
-        <input type="hidden" name="_subject" value="New enquiry from tnvsarma.github.io" />
-        <input type="hidden" name="_captcha" value="true" />
-        <input type="text" name="_honey" style="display:none" />
-
-        <label>Full Name
-          <input type="text" name="name" required placeholder="Your name" />
-        </label>
-        <label>Phone
-          <input type="tel" name="phone" required pattern="[0-9 +]{10,15}" placeholder="+91 9XXXXXXXXX" />
-        </label>
-        <label>Interested In
-          <select name="plan">
-            <option>Term / Protection</option>
+        <label>Full Name<input type="text" name="name" id="lfName" required placeholder="Your full name" /></label>
+        <label>Mobile Number<input type="tel" name="phone" id="lfPhone" required pattern="[0-9 +]{10,15}" placeholder="+91 9XXXXXXXXX" /></label>
+        <label>Email<input type="email" name="email" id="lfEmail" placeholder="you@example.com" /></label>
+        <label>City<input type="text" name="city" id="lfCity" placeholder="Rajahmundry" value="Rajahmundry" /></label>
+        <label>Requirement
+          <select name="requirement" id="lfReq">
+            <option>Term / Family Protection</option>
+            <option>Child Education Plan</option>
+            <option>Retirement / Pension</option>
             <option>Savings / Endowment</option>
-            <option>Child Plan</option>
-            <option>Pension / Retirement</option>
-            <option>ULIP / Wealth</option>
-            <option>Existing Policy Help</option>
+            <option>Wealth Creation / ULIP</option>
+            <option>Help with Existing Policy</option>
           </select>
         </label>
-        <label>Message
-          <textarea name="message" rows="3" placeholder="Tell me a little about what you need..."></textarea>
-        </label>
-        <button type="submit" class="btn btn-primary">Send Request</button>
-        <p class="form-note">Your details are confidential and only used to contact you.</p>
+        <label>Message (optional)<textarea name="message" id="lfMsg" rows="3" placeholder="Tell me a little about what you need..."></textarea></label>
+
+        <button type="submit" class="btn btn-gold full">Get Free Consultation <span class="arr">→</span></button>
+        <p class="form-note">By submitting, WhatsApp will open with your details prefilled to {{PHONE}}.</p>
       </form>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL STRIP ============ -->
+  <section class="social-strip">
+    <div class="container social-wrap">
+      <div>
+        <span class="kicker dark"><i></i> Follow Me</span>
+        <h3 class="ss-title">Stay updated with policy tips, tax-saving ideas &amp; family finance insights.</h3>
+      </div>
+      <ul class="socials">
+        <li><a class="soc fb" href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M22 12a10 10 0 1 0-11.6 9.9V15H7.9v-3h2.5V9.8c0-2.5 1.5-3.9 3.7-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 3h-2.3v6.9A10 10 0 0 0 22 12z"/></svg>
+        </a></li>
+        <li><a class="soc ig" href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A4.5 4.5 0 1 0 16.5 12 4.5 4.5 0 0 0 12 7.5zm0 2A2.5 2.5 0 1 1 9.5 12 2.5 2.5 0 0 1 12 9.5zM17.8 6a1 1 0 1 0 1 1 1 1 0 0 0-1-1z"/></svg>
+        </a></li>
+        <li><a class="soc yt" href="#" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.5 12 4.5 12 4.5s-7 0-8.9.6A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.6 8.9.6 8.9.6s7 0 8.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.5 12 31 31 0 0 0 23 7.2zM9.8 15.5v-7l6 3.5z"/></svg>
+        </a></li>
+        <li><a class="soc li" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6a2.5 2.5 0 0 1 2.48-2.5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.9-2 3.9-2 4.2 0 5 2.7 5 6.2V21h-4v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21h-4z"/></svg>
+        </a></li>
+        <li><a class="soc wa" href="https://wa.me/91{{PHONE}}" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 32 32" width="20" height="20" fill="currentColor"><path d="M16 .5A15.5 15.5 0 0 0 2.6 23.7L.5 31.5l8-2.1A15.5 15.5 0 1 0 16 .5zm7 18.6c-.4-.2-2.3-1.1-2.7-1.3s-.6-.2-.9.2-1 1.3-1.3 1.6-.5.3-.9.1a10.2 10.2 0 0 1-3-1.9 11.3 11.3 0 0 1-2.1-2.6c-.2-.4 0-.6.2-.8l.6-.7a3 3 0 0 0 .4-.7.7.7 0 0 0 0-.7c-.1-.2-.9-2.1-1.2-2.9s-.6-.6-.9-.6h-.7a1.4 1.4 0 0 0-1 .5 4.2 4.2 0 0 0-1.3 3.1 7.3 7.3 0 0 0 1.5 3.9c.2.3 2.6 4 6.4 5.6a21.2 21.2 0 0 0 2.1.8 5 5 0 0 0 2.3.1 3.8 3.8 0 0 0 2.5-1.8 3.1 3.1 0 0 0 .2-1.8c-.1-.2-.4-.3-.8-.5z"/></svg>
+        </a></li>
+      </ul>
     </div>
   </section>
 
   <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container footer-grid">
-      <div>
-        <div class="brand brand-footer">
-          <span class="brand-mark">LIC</span>
+    <div class="container footer-top">
+      <div class="f-brand">
+        <a href="#home" class="brand brand-footer">
+          <span class="brand-mark">TNV</span>
           <span class="brand-text">
             <strong>T. N. V. Sarma</strong>
-            <small>Development Officer · Rajahmundry</small>
+            <small>LIC · Development Officer · Branch {{BRANCH_CODE}}</small>
           </span>
-        </div>
+        </a>
         <p class="muted small">
-          Licensed representative of the Life Insurance Corporation of India.
+          Licensed representative of Life Insurance Corporation of India.
           This site is a personal professional page and is not an official LIC website.
         </p>
       </div>
 
       <div>
         <h4>Quick Links</h4>
-        <ul class="footer-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Plans</a></li>
-          <li><a href="#why">Why LIC</a></li>
+        <ul class="f-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#why">Why Me</a></li>
+          <li><a href="#plans">Plans</a></li>
+          <li><a href="#faq">FAQ</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
 
       <div>
-        <h4>Office</h4>
-        <p class="muted small">
-          {{OFFICE_ADDRESS}}<br/>
-          Rajahmundry, Andhra Pradesh – 533101<br/>
-          India
-        </p>
+        <h4>Services</h4>
+        <ul class="f-links">
+          <li>Family Protection</li>
+          <li>Child Education</li>
+          <li>Retirement Planning</li>
+          <li>Wealth Creation</li>
+          <li>Claim Assistance</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul class="f-links">
+          <li><small>Phone</small><a href="tel:+91{{PHONE}}">+91 {{PHONE}}</a></li>
+          <li><small>Email</small><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+          <li><small>Office</small>{{OFFICE_ADDRESS}}, Rajahmundry – 533101</li>
+        </ul>
       </div>
     </div>
 
     <div class="container footer-base">
       <small>© <span id="year"></span> T. N. V. Sarma. All rights reserved.</small>
-      <small>Built with care ·  <a href="https://www.licindia.in" target="_blank" rel="noopener">licindia.in</a></small>
+      <small><a href="https://www.licindia.in" target="_blank" rel="noopener">licindia.in</a> · Personal advisory page</small>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp -->
+  <!-- ============ FLOATING BUTTONS ============ -->
   <a class="fab-whatsapp" href="https://wa.me/91{{PHONE}}" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+    <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" aria-hidden="true">
       <path d="M16 .5A15.5 15.5 0 0 0 2.6 23.7L.5 31.5l8-2.1A15.5 15.5 0 1 0 16 .5zm0 28a12.5 12.5 0 0 1-6.4-1.7l-.5-.3-4.7 1.2 1.3-4.6-.3-.5A12.5 12.5 0 1 1 16 28.5zm7-9.4c-.4-.2-2.3-1.1-2.7-1.3s-.6-.2-.9.2-1 1.3-1.3 1.6-.5.3-.9.1a10.2 10.2 0 0 1-3-1.9 11.3 11.3 0 0 1-2.1-2.6c-.2-.4 0-.6.2-.8l.6-.7a3 3 0 0 0 .4-.7.7.7 0 0 0 0-.7c-.1-.2-.9-2.1-1.2-2.9s-.6-.6-.9-.6h-.7a1.4 1.4 0 0 0-1 .5 4.2 4.2 0 0 0-1.3 3.1 7.3 7.3 0 0 0 1.5 3.9c.2.3 2.6 4 6.4 5.6a21.2 21.2 0 0 0 2.1.8 5 5 0 0 0 2.3.1 3.8 3.8 0 0 0 2.5-1.8 3.1 3.1 0 0 0 .2-1.8c-.1-.2-.4-.3-.8-.5z"/>
     </svg>
+    <span>Chat</span>
   </a>
+
+  <button class="fab-top" id="fabTop" aria-label="Back to top">↑</button>
+
+  <!-- ============ LEAD CAPTURE POPUP ============ -->
+  <div class="popup" id="leadPopup" aria-hidden="true">
+    <div class="popup-card glass-card-dark">
+      <button class="popup-close" id="popupClose" aria-label="Close">×</button>
+      <span class="kicker light"><i></i> Special For You</span>
+      <h3>Get a Free LIC Plan Recommendation</h3>
+      <p>Leave your number and I'll personally call within a few hours with a plan that fits your family.</p>
+      <form onsubmit="return submitLead(event, true)">
+        <input type="text" id="pName" required placeholder="Your name" />
+        <input type="tel" id="pPhone" required pattern="[0-9 +]{10,15}" placeholder="+91 9XXXXXXXXX" />
+        <button type="submit" class="btn btn-gold full">Request Callback <span class="arr">→</span></button>
+      </form>
+    </div>
+  </div>
 
   <script src="assets/js/main.js"></script>
 </body>

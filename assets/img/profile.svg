@@ -1,25 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="LIC Development Officer portrait">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b2a6b"/>
-      <stop offset="1" stop-color="#1a3e8e"/>
+      <stop offset="0" stop-color="#0a1b4a"/>
+      <stop offset="1" stop-color="#1e3aa1"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.8">
-      <stop offset="0" stop-color="#fdd35c" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#fdd35c" stop-opacity="0"/>
+    <radialGradient id="glow" cx="0.7" cy="0.25" r="0.7">
+      <stop offset="0" stop-color="#f0c75e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0c75e" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a274d"/>
+      <stop offset="1" stop-color="#0a1230"/>
+    </linearGradient>
   </defs>
-  <rect width="400" height="400" fill="url(#bg)"/>
-  <rect width="400" height="400" fill="url(#glow)"/>
-  <!-- Stylised silhouette -->
-  <g fill="#ffffff" opacity="0.92">
-    <circle cx="200" cy="155" r="58"/>
-    <path d="M88 360c0-62 50-112 112-112s112 50 112 112v40H88z"/>
-  </g>
-  <!-- LIC badge -->
-  <g transform="translate(200 340)">
-    <rect x="-46" y="-22" width="92" height="44" rx="22" fill="#f5b400"/>
-    <text x="0" y="6" text-anchor="middle" font-family="Inter, Arial, sans-serif"
-          font-size="18" font-weight="800" fill="#0b2a6b">LIC OFFICER</text>
+
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <rect width="400" height="500" fill="url(#glow)"/>
+
+  <!-- Subtle ring -->
+  <circle cx="200" cy="200" r="150" fill="none" stroke="#d4af37" stroke-opacity="0.18" stroke-width="2"/>
+  <circle cx="200" cy="200" r="180" fill="none" stroke="#d4af37" stroke-opacity="0.10" stroke-width="2"/>
+
+  <!-- Suit / shoulders -->
+  <path d="M50 500 C 60 380 120 330 200 330 C 280 330 340 380 350 500 Z" fill="url(#suit)"/>
+  <!-- Shirt -->
+  <path d="M170 330 L200 360 L230 330 L240 410 L160 410 Z" fill="#ffffff" opacity="0.95"/>
+  <!-- Tie -->
+  <path d="M195 360 L200 355 L205 360 L210 460 L200 480 L190 460 Z" fill="#d4af37"/>
+
+  <!-- Head -->
+  <circle cx="200" cy="220" r="78" fill="#f3d6b3"/>
+  <!-- Hair -->
+  <path d="M130 198 C 132 152 168 130 200 130 C 232 130 268 152 270 198 C 250 178 230 172 200 172 C 170 172 150 178 130 198 Z" fill="#26221c"/>
+
+  <!-- Tag -->
+  <g transform="translate(200 472)">
+    <rect x="-92" y="-22" width="184" height="36" rx="18" fill="#d4af37"/>
+    <text x="0" y="3" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+          font-size="14" font-weight="800" letter-spacing="2" fill="#0a1b4a">LIC OFFICER</text>
   </g>
 </svg>
