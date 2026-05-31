@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a6b"/>
+      <stop offset="1" stop-color="#1a3e8e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fdd35c" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fdd35c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect width="400" height="400" fill="url(#glow)"/>
+  <!-- Stylised silhouette -->
+  <g fill="#ffffff" opacity="0.92">
+    <circle cx="200" cy="155" r="58"/>
+    <path d="M88 360c0-62 50-112 112-112s112 50 112 112v40H88z"/>
+  </g>
+  <!-- LIC badge -->
+  <g transform="translate(200 340)">
+    <rect x="-46" y="-22" width="92" height="44" rx="22" fill="#f5b400"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Inter, Arial, sans-serif"
+          font-size="18" font-weight="800" fill="#0b2a6b">LIC OFFICER</text>
+  </g>
+</svg>
