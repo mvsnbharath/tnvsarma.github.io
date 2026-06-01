@@ -1,0 +1,70 @@
+{
+  "assistantName": "LIC Assistant",
+  "fallback": "I can help with LIC plans, premium estimates, policy servicing, claims, documents and contact details from this website. For exact advice, please contact T. N. V. Sarma on WhatsApp.",
+  "entries": [
+    {
+      "id": "plans-overview",
+      "title": "LIC plan guidance",
+      "keywords": ["plan", "plans", "policy", "term", "child", "retirement", "pension", "saving", "savings", "wealth", "ulip", "endowment", "money back"],
+      "answer": "This site covers LIC plan guidance for family protection, child education, retirement and pension planning, savings/endowment needs, wealth creation and existing policy support. Share your age, goal, budget and family responsibilities to get a personal recommendation.",
+      "actionLabel": "View plans",
+      "actionHref": "#plans"
+    },
+    {
+      "id": "premium-estimate",
+      "title": "Premium estimate",
+      "keywords": ["premium", "calculator", "estimate", "quote", "monthly", "annual", "amount", "sum assured", "term"],
+      "answer": "Use the premium calculator on this page for a quick indicative estimate based on age, sum assured and policy term. The result is not an official LIC quote; final premium and benefits should be confirmed from official LIC plan documents.",
+      "actionLabel": "Open calculator",
+      "actionHref": "#calculator"
+    },
+    {
+      "id": "claims-servicing",
+      "title": "Claims and policy servicing",
+      "keywords": ["claim", "claims", "death claim", "maturity", "survival", "servicing", "service", "revival", "loan", "nominee", "nomination", "address", "pan", "bank", "ecs", "neft"],
+      "answer": "For existing LIC policies, support is available for premium reminders, revival, loans, nominee updates, address or bank changes, claim assistance, maturity follow-up and related servicing. Keep your policy number and ID details ready when you contact.",
+      "actionLabel": "See services",
+      "actionHref": "#servicing"
+    },
+    {
+      "id": "documents-needed",
+      "title": "Documents usually needed",
+      "keywords": ["document", "documents", "proof", "kyc", "id", "aadhaar", "pan", "photo", "income", "medical", "bank"],
+      "answer": "Common documents include photo ID, address proof, PAN, recent photo, bank details and any income or medical documents required for the chosen plan. Exact document requirements depend on the plan, age, sum assured and underwriting rules.",
+      "actionLabel": "Ask on WhatsApp",
+      "actionHref": "whatsapp"
+    },
+    {
+      "id": "contact-office",
+      "title": "Contact and office",
+      "keywords": ["contact", "phone", "call", "whatsapp", "office", "address", "location", "map", "rajahmundry", "email", "meet"],
+      "answer": "You can call, WhatsApp or use the contact form on this page. The form opens WhatsApp with your details prefilled so the conversation can start quickly. Office details and map are available in the contact section.",
+      "actionLabel": "Go to contact",
+      "actionHref": "#contact"
+    },
+    {
+      "id": "home-visit",
+      "title": "Home visit and phone guidance",
+      "keywords": ["home", "visit", "meet", "appointment", "phone", "online", "near me", "convenient"],
+      "answer": "You do not always need to visit the office. Guidance can usually happen by phone, WhatsApp, at home, or at a convenient meeting place around Rajahmundry, depending on the request.",
+      "actionLabel": "Book consultation",
+      "actionHref": "#contact"
+    },
+    {
+      "id": "tax-saving",
+      "title": "Tax-saving discussion",
+      "keywords": ["tax", "80c", "deduction", "income tax", "saving tax", "exemption"],
+      "answer": "LIC plans may help with tax planning depending on current tax laws, eligibility and the policy chosen. For accurate tax treatment, discuss your income, policy details and latest rules with the advisor or your tax professional.",
+      "actionLabel": "Ask advisor",
+      "actionHref": "whatsapp"
+    },
+    {
+      "id": "disclaimer",
+      "title": "Important disclaimer",
+      "keywords": ["official", "lic website", "disclaimer", "guarantee", "guaranteed", "irda", "irdai", "risk"],
+      "answer": "This is a personal professional page and not an official LIC of India website. Any benefits, premiums, terms and conditions should be verified from official LIC documents before purchase.",
+      "actionLabel": "Open LIC website",
+      "actionHref": "https://www.licindia.in"
+    }
+  ]
+}
