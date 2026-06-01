@@ -4,8 +4,7 @@
    ===================================================== */
 
 // IMPORTANT: this is the phone number used for all WhatsApp links / forms.
-// Replace {{PHONE}} here once when going live.
-const PHONE = "{{PHONE}}".replace(/\D/g, "") || "9999999999";
+const PHONE = "9849669254";
 
 document.addEventListener("DOMContentLoaded", () => {
   initPreloader();
